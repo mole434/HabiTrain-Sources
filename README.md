@@ -1,37 +1,12 @@
-# 哈比列车 · 对应源码
+# 哈比列车 · 游戏源码
 
-这里按发布批次提供列车修改版的源码、构建说明和原作者许可。请按所用组件的版本下载，保留包内的著作权及第三方声明。各组件分别适用包内条款。
+列车游戏的职业、Journey、Spark、音乐和结算源码按发布批次收录。请按所用版本选择 ZIP，并保留包内署名和许可文件。
+
+启动器已独立发布。查找 PCL 鼹鼠改版，请前往 [启动器源码仓库](https://github.com/mole434/PCL-Mole-Sources)。
 
 [职业与组件校验清单](https://github.com/mole434/HabiTrain-Sources/releases/download/sources-01/SHA256SUMS.txt) · [职业与组件附件](https://github.com/mole434/HabiTrain-Sources/releases/tag/sources-01) · [原下载站](https://download.h23d7a299.nyat.app:53689/#sources)
 
 请下载表格中的 ZIP。GitHub 自动生成的仓库快照只包含索引。Windows 可用 `Get-FileHash -Algorithm SHA256 文件名.zip` 对照完整校验值。
-
-## PCL 鼹鼠改版 · 完整源码包
-
-本项目基于龙腾猫跃的 [Plain Craft Launcher](https://github.com/Meloong-Git/PCL) 独立制作第三方改版。下列 18 个 ZIP 与原站发布文件一致，保留了构建工具、依赖、上游许可和第三方声明。请按版本选择对应包。
-
-[本组附件](https://github.com/mole434/HabiTrain-Sources/releases/tag/pcl-sources-01) · [SHA-256 清单](https://github.com/mole434/HabiTrain-Sources/releases/download/pcl-sources-01/SHA256SUMS.txt)
-
-| 版本 | GitHub 下载 | 原站 | SHA-256 |
-| --- | --- | --- | --- |
-| PCL 鼹鼠改版 mole.53 | [整包](https://github.com/mole434/HabiTrain-Sources/releases/download/pcl-sources-01/2026121101-pcl-train-53--pcl-source.zip) | [备用](https://download.h23d7a299.nyat.app:53689/releases/2026121101-pcl-train-53/pcl-source.zip) | `f8cf34c2481a6894a5df999361fc3730f8721e4d7192a1df30953e8a216095cf` |
-| PCL 鼹鼠改版 mole.52 | [整包](https://github.com/mole434/HabiTrain-Sources/releases/download/pcl-sources-01/2026120402-pcl-train-52--pcl-source.zip) | [备用](https://download.h23d7a299.nyat.app:53689/releases/2026120402-pcl-train-52/pcl-source.zip) | `fb0f1317bb7e72de2c516d9fd02d295d0aa06b2e5c3401f50e44a89b0931f84c` |
-| PCL 鼹鼠改版 mole.51 | [整包](https://github.com/mole434/HabiTrain-Sources/releases/download/pcl-sources-01/2026120401-pcl-train-51--pcl-source.zip) | [备用](https://download.h23d7a299.nyat.app:53689/releases/2026120401-pcl-train-51/pcl-source.zip) | `6b4fe058fc1aba289bcf60c9654efb5d9fff2cf00945603e3504db25836fbab3` |
-| PCL 鼹鼠改版 mole.50 | [整包](https://github.com/mole434/HabiTrain-Sources/releases/download/pcl-sources-01/2026120303-pcl-train-50--pcl-source.zip) | [备用](https://download.h23d7a299.nyat.app:53689/releases/2026120303-pcl-train-50/pcl-source.zip) | `56e21b4d3e9de3bca4e38753acc5a3feb499ce2de1e47b7023ba842a15bfa088` |
-| PCL 鼹鼠改版 mole.49 | [整包](https://github.com/mole434/HabiTrain-Sources/releases/download/pcl-sources-01/2026120302-pcl-train-49--pcl-source.zip) | [备用](https://download.h23d7a299.nyat.app:53689/releases/2026120302-pcl-train-49/pcl-source.zip) | `879975c1aead19a9d7a6c27907b685c73734d8e6bde77a93b5221632860d7aa8` |
-| PCL 鼹鼠改版 mole.47 | [整包](https://github.com/mole434/HabiTrain-Sources/releases/download/pcl-sources-01/2026120109-pcl-train-47--pcl-source.zip) | [备用](https://download.h23d7a299.nyat.app:53689/releases/2026120109-pcl-train-47/pcl-source.zip) | `7e3bd99c1b4387d46a7453a3523006d1d3a2dca554e90cb75d8a0bd9a5dd62c4` |
-| PCL 鼹鼠改版 mole.46 | [整包](https://github.com/mole434/HabiTrain-Sources/releases/download/pcl-sources-01/2026120108-pcl-train-46--pcl-source.zip) | [备用](https://download.h23d7a299.nyat.app:53689/releases/2026120108-pcl-train-46/pcl-source.zip) | `cf780cafdab8450a9a0bc7c475ee813100b18ad036dc99731a5fc4b13bddfb12` |
-| PCL 鼹鼠改版 mole.45 | [整包](https://github.com/mole434/HabiTrain-Sources/releases/download/pcl-sources-01/2026120107-pcl-train-45--pcl-source.zip) | [备用](https://download.h23d7a299.nyat.app:53689/releases/2026120107-pcl-train-45/pcl-source.zip) | `0824085dcbaae28156f12156c0918e060ee44e31538d00832a31e80a9aaf48ed` |
-| PCL 鼹鼠改版 mole.44 | [整包](https://github.com/mole434/HabiTrain-Sources/releases/download/pcl-sources-01/2026120106-pcl-train-44--pcl-source.zip) | [备用](https://download.h23d7a299.nyat.app:53689/releases/2026120106-pcl-train-44/pcl-source.zip) | `c006431ccc82b1c82b134c9028d2be4fd9f608514f75443f79c2c57278049256` |
-| PCL 鼹鼠改版 mole.43 | [整包](https://github.com/mole434/HabiTrain-Sources/releases/download/pcl-sources-01/2026120105-pcl-train-43--pcl-source.zip) | [备用](https://download.h23d7a299.nyat.app:53689/releases/2026120105-pcl-train-43/pcl-source.zip) | `6c7133e3892460d407da39a78755f6eb5932e9acb22c68ada4ce12bc6c595436` |
-| PCL 鼹鼠改版 mole.42 | [整包](https://github.com/mole434/HabiTrain-Sources/releases/download/pcl-sources-01/2026120104-pcl-train-42--pcl-source.zip) | [备用](https://download.h23d7a299.nyat.app:53689/releases/2026120104-pcl-train-42/pcl-source.zip) | `7913ff83a251d46a45d2998e367881c1f24d6662286ac8aae737224cfc8cae92` |
-| PCL 鼹鼠改版 mole.41 | [整包](https://github.com/mole434/HabiTrain-Sources/releases/download/pcl-sources-01/2026120103-pcl-train-41--pcl-source.zip) | [备用](https://download.h23d7a299.nyat.app:53689/releases/2026120103-pcl-train-41/pcl-source.zip) | `96fe8665d7d224421fd280043f2b9cdecee3396e641fb2cea6374bdf624f31fc` |
-| PCL 鼹鼠改版 mole.40 | [整包](https://github.com/mole434/HabiTrain-Sources/releases/download/pcl-sources-01/2026120102-pcl-train-40--pcl-source.zip) | [备用](https://download.h23d7a299.nyat.app:53689/releases/2026120102-pcl-train-40/pcl-source.zip) | `6dd2e53f81b1145f9bc68d1e725a39d18706c191f30bdc05baf862ee51d31f02` |
-| PCL 鼹鼠改版 mole.39 | [整包](https://github.com/mole434/HabiTrain-Sources/releases/download/pcl-sources-01/2026120101-pcl-train-39--pcl-source.zip) | [备用](https://download.h23d7a299.nyat.app:53689/releases/2026120101-pcl-train-39/pcl-source.zip) | `be79d834ad78ed12de3e97da537fcb0cfa06cefdbf346b715d6e8fb817d307a2` |
-| PCL 鼹鼠改版 mole.37 | [整包](https://github.com/mole434/HabiTrain-Sources/releases/download/pcl-sources-01/2026113001-pcl-train-37--pcl-source.zip) | [备用](https://download.h23d7a299.nyat.app:53689/releases/2026113001-pcl-train-37/pcl-source.zip) | `c833ca1ff77a4512d9eba87d261309cbab0cc3917df3cb4a565c5cd9d80ecbac` |
-| PCL 鼹鼠改版 mole.36 | [整包](https://github.com/mole434/HabiTrain-Sources/releases/download/pcl-sources-01/2026112901-pcl-train-36--pcl-source.zip) | [备用](https://download.h23d7a299.nyat.app:53689/releases/2026112901-pcl-train-36/pcl-source.zip) | `c7c04d92f5b1802df42fbbd89a7afdfb67c578d8d2bca932132f0ecc580ff7c4` |
-| PCL 鼹鼠改版 mole.35 | [整包](https://github.com/mole434/HabiTrain-Sources/releases/download/pcl-sources-01/2026112701-pcl-train-35--pcl-source.zip) | [备用](https://download.h23d7a299.nyat.app:53689/releases/2026112701-pcl-train-35/pcl-source.zip) | `205fe3de28b29b97b0b4b2b7800b24604d7a050fd226de44901b2e13a3446439` |
-| PCL 鼹鼠改版 mole.34 | [整包](https://github.com/mole434/HabiTrain-Sources/releases/download/pcl-sources-01/2026111701-pcl-train-34--pcl-source.zip) | [备用](https://download.h23d7a299.nyat.app:53689/releases/2026111701-pcl-train-34/pcl-source.zip) | `86b90bc741acd5bf7d152a5e85a5519ed71c716dbef02159c06424ebc547113a` |
 
 ## 音乐与历史结算 · 修改源码
 
