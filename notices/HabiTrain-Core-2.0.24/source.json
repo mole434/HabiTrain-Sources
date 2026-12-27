@@ -1,0 +1,30 @@
+{
+  "habitrainJarSHA256": "c6cc4ba2bbaaf431b7b2946898d10e48cd2947402eae8a7bbe8bfdd3bebd61b7",
+  "shaders": [
+    {
+      "file": "assets/habitrain_core/shaders/core/ticket_ghost.fsh",
+      "sha256": "ec6857fbda7f63e80b6aee67d46d718492f68f751eec19b9ed6bc7b1ff0e9007",
+      "exact": true
+    },
+    {
+      "file": "assets/habitrain_core/shaders/core/ticket_ghost.json",
+      "sha256": "5b2cd65be7155645511bd42caec2237f507ce3df532050099bf9b0d11f55d1ef",
+      "exact": true
+    },
+    {
+      "file": "assets/habitrain_core/shaders/core/ticket_paper.fsh",
+      "sha256": "d1e427e67a3dfd82ad698399d48a2cdfb9e0c7186efca42c392322ad217557be",
+      "exact": true
+    },
+    {
+      "file": "assets/habitrain_core/shaders/core/ticket_paper.json",
+      "sha256": "c480f0ae56cf5daf6b0f49df028cd8944e556f5f40d7f90a9d6e219fd86dd552",
+      "exact": true
+    },
+    {
+      "file": "assets/habitrain_core/shaders/core/ticket_paper.vsh",
+      "sha256": "f49ef060bb74ae5339219382ffa33baa56aad6603ad6b9e18618181665ed992a",
+      "exact": true
+    }
+  ]
+}
