@@ -12,6 +12,12 @@
 
 如历史包内的说明指向已停用的下载站，请按版本从下表获取对应源码。旧链接仅作历史记录。
 
+## Journey.2 · 黄油手背包说明
+
+[下载百科筛选模组对应源码](journey.2/train-guide-filter-buttertooltip.2-source.zip) · GPL-3.0-or-later · SHA-256 `ffdbe359483ef124ac4f4b230aea5519b6ed4a273950050d07b5b05a28056d9b`
+
+本包对应 `train_guide_filter 1.1.1+journey.1.buttertooltip.2`，包括构建脚本、依赖校验值、许可与原作者署名。随附 NOTICE 中的旧链接属于历史记录，原版源码见 [Journey.1](https://github.com/mole434/HabiTrain-Sources/releases/download/sources-01/20261224193737-journey.1--train-journey-source.zip)。
+
 ## 音乐与历史结算 · 修改源码
 
 Dango Music 的同一份修改源码涵盖 music.unify.1 和 music.hud.1 两个入口，延伸至 music.layers.1。联合构建还需要录制器工程。两份结算源码分别对应 settlement.ui.4 和 settlement.ui.5。各包说明中列出了所需的上游和构建基底。表内校验值适用于 GitHub 附件。
