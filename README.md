@@ -12,6 +12,12 @@
 
 如历史包内的说明指向已停用的下载站，请按版本从下表获取对应源码。旧链接仅作历史记录。
 
+## Journey.3 · 观战、场景、安全出生、客户端恢复、训练及管理台
+
+[下载六个组件的完整对应源码](journey.3/train-journey.3-source.zip) · GPL-3.0-or-later · SHA-256 `36bafd9ae757c6dc1539d668cd788c99c1748ab4e6c4eab0f91862754f614882`
+
+包含构建脚本、依赖校验值、资源、来源说明和许可。每个组件的改动与署名见对应目录中的 prod/NOTICE.txt。
+
 ## Journey.2 · 黄油手背包说明
 
 [下载百科筛选模组对应源码](journey.2/train-guide-filter-buttertooltip.2-source.zip) · GPL-3.0-or-later · SHA-256 `ffdbe359483ef124ac4f4b230aea5519b6ed4a273950050d07b5b05a28056d9b`
