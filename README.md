@@ -12,6 +12,12 @@
 
 如历史包内的说明指向已停用的下载站，请按版本从下表获取对应源码。旧链接仅作历史记录。
 
+## Journey.4 · 开场、地图、对局回放与思索教程
+
+[下载十三个组件的完整对应源码](journey.4/train-journey.4-source.zip) · GPL-3.0-or-later · SHA-256 `41a364420972ccd1fa23c640c748d2838a9d1038ab058b3582cdb307c55d494b`
+
+包含构建脚本、依赖校验值、资源、来源说明和许可。组件的改动与署名见对应目录的来源记录和说明文件。
+
 ## Journey.3 · 观战、场景、安全出生、客户端恢复、训练及管理台
 
 [下载六个组件的完整对应源码](journey.3/train-journey.3-source.zip) · GPL-3.0-or-later · SHA-256 `36bafd9ae757c6dc1539d668cd788c99c1748ab4e6c4eab0f91862754f614882`
