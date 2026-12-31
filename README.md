@@ -12,6 +12,12 @@
 
 如历史包内的说明指向已停用的下载站，请按版本从下表获取对应源码。旧链接仅作历史记录。
 
+## Fakesteve.3 · 伪人时刻
+
+[下载完整对应源码](fakesteve.3/trainroles-fakesteve.3-source.zip) · GPL-3.0-only · SHA-256 0beb680d208eecb1a98597dde01b96dd6759ecad036f5cc71c7638ff33e8ce3d
+
+本版加入伪人时刻，包含仅目标可见的幻象、感染、追猎、到期结算和回放。沿用游魂及斗士拳套的伤害修复。源码内含来源、许可、变更说明以及构建与校验方法。
+
 ## Nightglove.2 · 列车职业扩展
 
 [下载完整对应源码](nightglove.2/trainroles-nightglove.2-source.zip) · GPL-3.0-only · SHA-256 d576df844f9f539c183121cc5a097f562d5525c6f3decc5c39d73c900d8051aa
