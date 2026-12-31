@@ -12,6 +12,12 @@
 
 如历史包内的说明指向已停用的下载站，请按版本从下表获取对应源码。旧链接仅作历史记录。
 
+## Nightglove.2 · 列车职业扩展
+
+[下载完整对应源码](nightglove.2/trainroles-nightglove.2-source.zip) · GPL-3.0-only · SHA-256 d576df844f9f539c183121cc5a097f562d5525c6f3decc5c39d73c900d8051aa
+
+本版包含神父、命令方块事件、区域地图、黑夜降临、菌菇学者和游魂与斗士拳套伤害修正。源码内含来源、许可、变更说明以及构建与校验方法。
+
 ## Journey.4 · 开场、地图、对局回放与思索教程
 
 [下载十三个组件的完整对应源码](journey.4/train-journey.4-source.zip) · GPL-3.0-or-later · SHA-256 `41a364420972ccd1fa23c640c748d2838a9d1038ab058b3582cdb307c55d494b`
