@@ -12,6 +12,12 @@
 
 如历史包内的说明指向已停用的下载站，请按版本从下表获取对应源码。旧链接仅作历史记录。
 
+## Twins.2 · 双生之子
+
+[下载完整对应源码](twins.2/trainroles-twins.2-source.zip) · GPL-3.0-only · SHA-256 22c223399d8852da970fa3f745ad303e602c25e2adbf9a1a09f5dcc9f333aa35
+
+本版加入普通局双生之子词条，包含真人配对、叠乘、双端碰撞箱同步和心情任务共享。保留封印遗物等现有功能。源码内含来源、许可、变更说明以及构建与校验方法。
+
 ## Relics.7 · 封印遗物
 
 [下载完整对应源码](relics.7/trainroles-relics.7-source.zip) · GPL-3.0-only · SHA-256 ff963188329a524192bf00f96db733e85ef9b864f569ce6fc32571249fbe06c8
