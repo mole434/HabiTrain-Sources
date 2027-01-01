@@ -12,6 +12,12 @@
 
 如历史包内的说明指向已停用的下载站，请按版本从下表获取对应源码。旧链接仅作历史记录。
 
+## Relics.7 · 封印遗物
+
+[下载完整对应源码](relics.7/trainroles-relics.7-source.zip) · GPL-3.0-only · SHA-256 ff963188329a524192bf00f96db733e85ef9b864f569ce6fc32571249fbe06c8
+
+本版为普通局加入封印遗物词条与十二件遗物，保留伪人时刻、游魂和斗士拳套修复。源码内含来源、许可、变更说明以及构建与校验方法。
+
 ## Fakesteve.3 · 伪人时刻
 
 [下载完整对应源码](fakesteve.3/trainroles-fakesteve.3-source.zip) · GPL-3.0-only · SHA-256 0beb680d208eecb1a98597dde01b96dd6759ecad036f5cc71c7638ff33e8ce3d
