@@ -12,6 +12,12 @@
 
 如历史包内的说明指向已停用的下载站，请按版本从下表获取对应源码。旧链接仅作历史记录。
 
+## Gambler.8 · 抽牌赌徒
+
+[下载完整对应源码](gambler.8/trainroles-gambler.8-source.zip) · GPL-3.0-only · SHA-256 a191def6640d2811fcef4490e5a09b27dd698bb29b91116778c44e1637bb7fbe
+
+普通局新增中立职业「抽牌赌徒」。每 120 秒抽一张身份牌，完成任务还能加抽。按技能键选牌，潜行开枪换职。空手牌时潜行开枪会自尽。保留现有胜负判定和双生之子。源码内含来源、许可、变更说明以及构建与校验方法。
+
 ## Twins.2 · 双生之子
 
 [下载完整对应源码](twins.2/trainroles-twins.2-source.zip) · GPL-3.0-only · SHA-256 22c223399d8852da970fa3f745ad303e602c25e2adbf9a1a09f5dcc9f333aa35
