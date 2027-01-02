@@ -12,6 +12,12 @@
 
 如历史包内的说明指向已停用的下载站，请按版本从下表获取对应源码。旧链接仅作历史记录。
 
+## Veteran.2 · 退伍军人
+
+[下载完整对应源码](veteran.2/trainroles-veteran.2-source.zip) · GPL-3.0-only · SHA-256 79981ec82b4f7e1bf16742b49e6e4901e2df2a5ea9d40c6478908aa0b65d326b
+
+普通局新增乘客职业「退伍军人」。附近有人手持近战武器时，每局可自动领一把军刀。也可花 250 金币购刀。手持近战武器时按技能键冲刺，冷却 60 秒。原有「老兵」仍保留。源码内含来源、许可、变更说明以及构建与校验方法。
+
 ## Gambler.8 · 抽牌赌徒
 
 [下载完整对应源码](gambler.8/trainroles-gambler.8-source.zip) · GPL-3.0-only · SHA-256 a191def6640d2811fcef4490e5a09b27dd698bb29b91116778c44e1637bb7fbe
