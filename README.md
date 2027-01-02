@@ -12,6 +12,12 @@
 
 如历史包内的说明指向已停用的下载站，请按版本从下表获取对应源码。旧链接仅作历史记录。
 
+## Glitchrobot.1 · 故障机器人
+
+[下载完整对应源码](glitchrobot.1/trainroles-glitchrobot.1-source.zip) · GPL-3.0-only · SHA-256 9ddcaff2827f38bb965b286074c1d6f84b6d97afd7bb1d86d5babbcea2b04e3c
+
+普通局新增乘客职业「故障机器人」。夜视仪售价 100 金币，戴上后可用 25 金币修理 25 点电量。每 30 秒故障一次，持续 3.5 秒。死亡时在身边留下半径 6 格的减速云。原有「机器人」保留。源码内含来源、许可、变更说明以及构建与校验方法。
+
 ## Veteran.2 · 退伍军人
 
 [下载完整对应源码](veteran.2/trainroles-veteran.2-source.zip) · GPL-3.0-only · SHA-256 79981ec82b4f7e1bf16742b49e6e4901e2df2a5ea9d40c6478908aa0b65d326b
