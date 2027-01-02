@@ -12,6 +12,12 @@
 
 如历史包内的说明指向已停用的下载站，请按版本从下表获取对应源码。旧链接仅作历史记录。
 
+## Silencer.1 · 静语者求助
+
+[下载完整对应源码](silencer.1/trainroles-silencer.1-source.zip) · GPL-3.0-only · SHA-256 e4f605e178c422b33ef2dd12ee1a41bb438d888b09d019a68fb4394f50445b3e
+
+静语者沿用近距标记、二次确认及原沉默时间。增加普通文字限制和 30 秒求助。协助成功免受惩罚，未获救的非杀手在倒计时结束时触发惩罚，存活的真人静语者每人获得 120 金币。源码内含来源、许可、变更说明以及构建与校验方法。
+
 ## Engineer.2 · 工程师门具
 
 [下载完整对应源码](engineer.2/trainroles-engineer.2-source.zip) · GPL-3.0-only · SHA-256 3a916d61fce28d1a19435a30254b9b867ad675655c9b266cbb70a5c10cdb7e4f
