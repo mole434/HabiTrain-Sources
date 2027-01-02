@@ -12,6 +12,12 @@
 
 如历史包内的说明指向已停用的下载站，请按版本从下表获取对应源码。旧链接仅作历史记录。
 
+## Engineer.2 · 工程师门具
+
+[下载完整对应源码](engineer.2/trainroles-engineer.2-source.zip) · GPL-3.0-only · SHA-256 3a916d61fce28d1a19435a30254b9b867ad675655c9b266cbb70a5c10cdb7e4f
+
+工程师商店新增门板加固件 30 金币、门上警报器 15 金币、乘务员钥匙 90 金币和六芯门锁 100 金币。原维修工具、捕捉装置和电力恢复保留。修复工程师门高亮仍在而对应门已消失时的渲染崩溃。源码内含来源、许可、变更说明以及构建与校验方法。
+
 ## Glitchrobot.1 · 故障机器人
 
 [下载完整对应源码](glitchrobot.1/trainroles-glitchrobot.1-source.zip) · GPL-3.0-only · SHA-256 9ddcaff2827f38bb965b286074c1d6f84b6d97afd7bb1d86d5babbcea2b04e3c
